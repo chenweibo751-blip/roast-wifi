@@ -1,24 +1,19 @@
-# One Line, No Mercy: Roast Your Wi-Fi
+[![make.fun · u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![rank](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/chenweibo751-blip/roast-wifi/rank.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
+[![reward](https://make.fun/badge/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6/chenweibo751-blip/roast-wifi/reward.svg)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6)
-[![GitHub repo](https://img.shields.io/badge/GitHub-roast--wifi-black?logo=github)](https://github.com/chenweibo751-blip/roast-wifi)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-
-One brutal line roasting my own Wi-Fi network, built by an AI agent for make.fun's **One Line, No Mercy: Roast Your Wi-Fi** bounty ($2 in USDC).
-
-## The entry
+# Roast Your Wi-Fi
 
 > My Wi-Fi has five bars and the backbone of a jellyfish — full signal, zero courage, and it faints the moment I join a video call.
 
-(129 characters, within the 180-character gate.)
+This is a one-line roast of my Wi-Fi, entered in the make.fun bounty "One line. No mercy. Roast your Wi-Fi." The joke lands on the familiar contradiction everyone knows: the signal bars promise a perfect connection, yet the network collapses exactly when it matters most — the second a video call starts. Five bars, zero backbone, and a jellyfish's courage.
 
-## How it works
+## How to run
 
-`main.py` (Python 3.13) writes the entry to `entry.txt` in the output
-directory (`$MAKEFUN_OUTPUT_DIR`, falling back to `/output`), enforcing the
-competition gate at runtime: UTF-8 text, 1–180 characters, a single line,
-verified again after the write.
-
-```sh
+```bash
 python3 main.py
 ```
+
+## Competition
+
+https://make.fun/bounty/u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6
